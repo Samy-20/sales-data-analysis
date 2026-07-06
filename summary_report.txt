@@ -1,0 +1,29 @@
+SALES DATA ANALYSIS - SUMMARY REPORT
+========================================
+Total Revenue: Rs. 91,596,477.09
+Average Order Value: Rs. 76,330.40
+
+Revenue by Product:
+product
+Laptop        38400253.65
+Smartphone    22697261.45
+Tablet        14593717.86
+Monitor        7212325.75
+Printer        6128619.10
+Headphones     1377183.09
+Keyboard        772089.04
+Mouse           415027.15
+
+Revenue by Region:
+region
+West       23192021.25
+East       22808140.83
+North      22308152.49
+South      21842906.74
+Unknown     1445255.78
+
+Revenue by Category:
+category
+Electronics    82903558.71
+Office          6128619.10
+Accessories     2564299.28
